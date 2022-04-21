@@ -1,3 +1,5 @@
+``` matlab
+
 STATE.INI_TRI                       = 1; % initialize trial
 STATE.FIX_ACQ                       = 2; % fixation acquisition
 STATE.FIX_HOL                       = 3; % fixation hold
@@ -25,3 +27,5 @@ STATE.FI2_ACQ                       = 25; % cue on
 STATE.FI2_HOL                       = 26; % cue on
 STATE.ITI                           = 50;
 STATE.CLOSE                         = 99;
+
+```

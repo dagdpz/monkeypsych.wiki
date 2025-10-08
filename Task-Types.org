@@ -1,8 +1,6 @@
 # Types
 All types start with INI_TRI and end with ABORT/(SUCCESS + REWARD), then ITI
 
-***
-
 |Type |Info | State Order | 
 |1|fixation|FIX_ACQ FIX_HOL|
 |2|direct saccade/reach|FIX_ACQ FIX_HOL TAR_ACQ TAR_HOL|

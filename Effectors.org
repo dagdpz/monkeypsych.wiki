@@ -1,0 +1,9 @@
+# Effectors
+| Effector| Abbreviation| Info |
+|0|Sac|eye only|
+|1|Rea|hand only|
+|2|???|joint movement|
+|3|Dsa|dissociated saccade|
+|4|Dre|dissociated reach|
+|5|???|sensors|
+|6|cfr|dissociated reach with intitial central fixation|

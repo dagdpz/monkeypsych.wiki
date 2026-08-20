@@ -97,6 +97,8 @@ home:     fix_eye_x, fix_eye_y, fix_hnd_x, fix_hnd_y
 
 ## 5. Deg ↔ cm ↔ pix
 
+see also https://www.sr-research.com/eye-tracking-blog/background/visual-angle/
+
 **Positions (drawn stimuli)** — `deg2pix_xy`:
 
 ```

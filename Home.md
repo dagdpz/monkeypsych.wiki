@@ -7,8 +7,9 @@ Living bug list: [Issues.md](https://github.com/dagdpz/monkeypsych/blob/master/I
 
 ### Pages
 
-- [[Stimulus positioning and coordinate systems]] — task deg vs glass vs PTB; `screen_uh_cm`; offsets; conversion formulas
-- [[Converting screen coordinates to visual angle]] — stub, points at the page above
+- [[Stimulus positioning and coordinate systems]] — task deg vs subject display vs PTB; `screen_uh_cm`; offsets
+- [[Trial sequencing]] — `shuffle_conditions`, `force_conditions`, repeat-on-fail
+- [[Converting screen coordinates to visual angle]] — stub, points at the positioning page
 - [[States]]
 - [[Task Types]]
 - [[Effectors]]
